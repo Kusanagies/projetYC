@@ -3,13 +3,12 @@
 int main() {
     int nbMagic = 32;
     int input;
-    A:
+    printf("Veuillez saisir un nombre :\n");
     scanf("%d", &input);
     if(input == nbMagic){
-        printf("Bravo\n");
-    }else{
+        printf("\x1b[1;32mBravo ! \x1b[1;33mC'est la \x1b[1;36mbonne \x1b[1;35mréponse !\x1b[0m\n"); 
+    } else {
         printf("Perdu\n");  
-        goto A;
     }
     
     printf("Hello World\n");
